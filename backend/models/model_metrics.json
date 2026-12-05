@@ -1,0 +1,122 @@
+{
+  "model_name": "Random Forest Classifier",
+  "trained_at": "2026-12-05T19:47:18.989507+00:00",
+  "dataset_rows": 25000,
+  "train_rows": 20000,
+  "test_rows": 5000,
+  "class_labels": [
+    "Slight",
+    "Serious",
+    "Fatal"
+  ],
+  "accuracy": 81.06,
+  "precision_weighted": 83.46,
+  "recall_weighted": 81.06,
+  "f1_weighted": 81.92,
+  "precision_macro": 71.87,
+  "recall_macro": 75.6,
+  "f1_macro": 73.36,
+  "roc_auc_weighted": 93.09,
+  "per_class": [
+    {
+      "label": "Slight",
+      "precision": 94.22,
+      "recall": 85.63,
+      "f1_score": 89.72,
+      "support": 3500
+    },
+    {
+      "label": "Serious",
+      "precision": 55.66,
+      "recall": 70.18,
+      "f1_score": 62.08,
+      "support": 1100
+    },
+    {
+      "label": "Fatal",
+      "precision": 65.74,
+      "recall": 71.0,
+      "f1_score": 68.27,
+      "support": 400
+    }
+  ],
+  "confusion_matrix": [
+    [
+      2997,
+      500,
+      3
+    ],
+    [
+      183,
+      772,
+      145
+    ],
+    [
+      1,
+      115,
+      284
+    ]
+  ],
+  "feature_importances": [
+    {
+      "feature": "number_of_casualties",
+      "label": "Number Of Casualties",
+      "importance": 16.99
+    },
+    {
+      "feature": "urban_or_rural",
+      "label": "Urban Or Rural",
+      "importance": 16.2
+    },
+    {
+      "feature": "speed_limit",
+      "label": "Speed Limit",
+      "importance": 9.21
+    },
+    {
+      "feature": "visibility_km",
+      "label": "Visibility Km",
+      "importance": 8.15
+    },
+    {
+      "feature": "longitude",
+      "label": "Longitude",
+      "importance": 6.38
+    },
+    {
+      "feature": "latitude",
+      "label": "Latitude",
+      "importance": 5.71
+    },
+    {
+      "feature": "weather_conditions",
+      "label": "Weather Conditions",
+      "importance": 5.6
+    },
+    {
+      "feature": "vehicle_type",
+      "label": "Vehicle Type",
+      "importance": 4.46
+    },
+    {
+      "feature": "road_surface",
+      "label": "Road Surface",
+      "importance": 4.04
+    },
+    {
+      "feature": "number_of_vehicles",
+      "label": "Number Of Vehicles",
+      "importance": 3.75
+    },
+    {
+      "feature": "road_type",
+      "label": "Road Type",
+      "importance": 3.57
+    },
+    {
+      "feature": "driver_age",
+      "label": "Driver Age",
+      "importance": 3.37
+    }
+  ]
+}
